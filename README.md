@@ -26,7 +26,7 @@ The script collects and displays basic system information using built-in Linux c
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/linux-system-info-tool.git
+git clone https://github.com/rajatsharmaatech/linux-system-info-tool.git
 ```
 
 Navigate into the project:
